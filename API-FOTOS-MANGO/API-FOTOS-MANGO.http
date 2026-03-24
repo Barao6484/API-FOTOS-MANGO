@@ -1,0 +1,6 @@
+@API_FOTOS_MANGO_HostAddress = http://localhost:5049
+
+GET {{API_FOTOS_MANGO_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
